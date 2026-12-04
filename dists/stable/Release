@@ -1,23 +1,23 @@
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Tue, 27 Oct 2026 02:38:52 +0000
+Date: Fri, 04 Dec 2026 04:13:51 +0000
 Label: VideoKidnapper
 Origin: VideoKidnapper
 Suite: stable
 MD5Sum:
- 2404345842438daffc46d9cd7055d892              152 Release
- d1dab36966b777ac38bb9b9101ade2f5            16649 main/binary-amd64/Packages
- 0dfcb46d6c774492ccefa470b4f94023             3768 main/binary-amd64/Packages.gz
+ 541d70e4f78dcc4c94e16d1ebabb59d2              152 Release
+ 3bfce1ae81ce70ef4d448dec08affc74            17634 main/binary-amd64/Packages
+ 2a7bbc049e07f0d642d36ada37bb25c3             3961 main/binary-amd64/Packages.gz
 SHA1:
- aa8531d9c8079e841dc560f4e2ea38a92aafae90              152 Release
- 6a1404e26a301c9c6713036542f23aca1edc8f20            16649 main/binary-amd64/Packages
- c591701872651b635647f59fbe9afcb3bfdbe738             3768 main/binary-amd64/Packages.gz
+ 6d3183dfed199ffc5c36809e8c86071fcc3e3ebd              152 Release
+ b25e1c051491a06674a3e0bc83cc0e8050bf30aa            17634 main/binary-amd64/Packages
+ f6d233b791d36a4c5fb18a010c68da5a1d298c94             3961 main/binary-amd64/Packages.gz
 SHA256:
- f0a37929095824b81e6edf6ae501987f9d3dee10c065398f46d28945eb53b178              152 Release
- dcc84d81ef2e0179ccc25f4ef3028c4cbf6431f26af30cca605f4078a1fe84f8            16649 main/binary-amd64/Packages
- 2420603752f78ce45c907a39a19ab40c18def4d7435156c4892a766e1db9044b             3768 main/binary-amd64/Packages.gz
+ 3ba3decbcb3e4632e4e400d560d3eac08fe46e4344ad09a363a600849f63ad7a              152 Release
+ b43f309bfbc6ca785b6674f0463e07989a04ef42422f0de8da496a6f1df02cf6            17634 main/binary-amd64/Packages
+ bd986fdd0106da8ef5a08eca0c259f3978ab4bbd7bcc598f6498e572157a78ad             3961 main/binary-amd64/Packages.gz
 SHA512:
- b443e01466cd7b5b0ee3f03c1100562d45a4f81bf9b493651e0b42de5fb748ba9b051b64795a7d18ff75a379e06ea294aa14a0b7223b7462664e89a7ca98cdff              152 Release
- 33b12ff0880af464ad2e36fe05d009449c562f3c39f2797df4ea9181e45632963b0e5135b0b30ba2b79fb6e7350a6d421d83a7e93c073b209e0b5c49ca85848c            16649 main/binary-amd64/Packages
- d99f551e431a8d00babc02516621f5661771766f6b1d6f94f33533393f68c68cfd8cb0cccc1e602322660ad4981edcaa03fd500f7670ad9ea8fba91946f15554             3768 main/binary-amd64/Packages.gz
+ c29b9262c41adaba5cb2d7f9924738917fae7a607a4be3c9569af0164659819b437795d6d7eba795b019c19cab6e65fe5d0931f99cbb17bf028bd25d10c149a6              152 Release
+ 16bbe8ff5597b2ac76caafc3a3654631e7f38e5d8fe88ab834842cea8f006d006e12a8b756be2df3cc2fb5e6a6fd352422073f1bbae7d98446c0efb745797f98            17634 main/binary-amd64/Packages
+ 946202dcdd1d9b1275265ac2de858482b3d010f76e4037855342d95f9cf062ce918b3917eeeae1937eae0a2e70ba421be9c3d9dc251a593578ffcb68b2b09ad1             3961 main/binary-amd64/Packages.gz
